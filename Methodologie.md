@@ -1,4 +1,7 @@
-## Methodologie
+## Implémentation
+
+
+### Etape 1
 
 <p align='justify'>Dans un premier temps, on construit le modèle d'apparence en cherchant toute
 l'information nécessaire pour décrire l'objet cible:</p><br/>
@@ -12,6 +15,9 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
   </ul>
 </ul>
 <br/>
+
+
+### Etape 2
 
 <p align='justify'>Dans un deuxième temps, on construit le modèle de mouvement pour prédire son emplacement dans les prochaines trames:</p><br/>
 <ul>
@@ -51,7 +57,8 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
 <br/>
 
 <p align='center'>
-  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_detection_cible.png" /><br/>
+  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.<br/>
 </p>
 <br/>
 <br/>
@@ -71,7 +78,8 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
 ## Suivi avec différents nombres de particules
 
 <p align='center'>
-  Capture d'écran du programme avec les différents nombres de particules pour la détection.
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_particules_number.png" /><br/>
+  Capture d'écran du programme avec les différents nombres de particules pour la détection.<br/>
 </p>
 <br/>
 <br/>
@@ -91,7 +99,8 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
 ## Histogramme RGB vs histogramme de niveaux de gris
 
 <p align='center'>
-  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_histogram_coulor_and_gray.png" /><br/>
+  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.<br/>
 </p>
 <br/>
 <br/>
