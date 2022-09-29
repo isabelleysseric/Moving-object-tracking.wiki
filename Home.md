@@ -1,1 +1,111 @@
-Welcome to the Moving-object-tracking wiki!
+# Suivi d'objets en mouvement
+<br/>
+<br/>
+
+## Methodologie
+
+<p align='justify'>Dans un premier temps, on construit le modèle d'apparence en cherchant toute
+l'information nécessaire pour décrire l'objet cible:</p><br/>
+- On récupère le vidéo et ses information techniques (nombre de trames, hauteur, largeur, etc
+- On récupère l'information de la première trame pour modéliser l'apparence de notre objet suivi:
+  - Cadre très étroit pour contenir l'objet du suivi et éliminer le plus d'arrière-plan
+  - Histogramme de couleur pour décrire l'information dans le cadre donc l'objet
+  - <p align='justify'>On génère un nombre aléatoire pour notre filtre en fonction de la hauteur et de la largeur de notre cadre et du nombre de particules que l'on souhaite utiliser.</p>
+<br/>
+
+<p align='justify'>Dans un deuxième temps, on construit le modèle de mouvement pour prédire son emplacement dans les prochaines trames:</p><br/>
+- On initialise le suivi par histogramme.
+- Pour chaque trame, sans compter la première:
+  - Récupérer la trame et son information au niveau de la couleur
+  - <p align='justify'>Activer le suivi de l'histogramme de couleur qui compare la trame avec la trame précédente (Dans mon code indépendament malheureusement)</p>
+  - Chercher le même cadre qu'à l'état précédent
+  - Générer des nouveaux cadre pour le futur cade
+  - <p align='justify'>Puis pour chacun, vérifier sa similarité avec le cadre qui se trouve à la trame précédente en fonction de son état.</p>
+  - <p align='justify'>calculer les probabilités cumulatives pour chaque cadre pour déterminer l'état courant parmi ceux-ci. Ce sera celui avec le poids le plus élevé.</p>
+  - Afficher l'état courant de chaque cadre avec un point.
+<br/>
+<br/>
+
+
+## Discussion
+
+
+### Forces de la méthode
+
+<p align='justify'>La méthode de filtre de particules est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
+
+<p align='justify'>L'histogramme de couleur permet de donner plus d'information sur l'objet mais aussi améliore le suivi par état quand il est utilisé avec les filtres à particules.</p><br/>
+
+<p align='justify'>La pondération permet de réduire le nombre de particule nécessaire au suivi sans affecter la précision, bien au contraire.</p><br/>
+<br/>
+<br/>
+
+
+### Forces de la méthode
+
+<p align='justify'>Par contre, il est nécessaire d'avoir un nombre suffisament grand de particules pour que la précision soit bonne, ce qui entraine un coût au niveau du temps de calcul.</p><br/>
+<br/>
+
+<p align='center'>
+  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.
+</p>
+<br/>
+<br/>
+
+
+### Commentaires
+
+<p align='justify'>Plus la région grandit, plus le temps de calcul devient important. Ici, le nombre d'erreur augmente.</p><br/>
+
+<p align='justify'>Mais théoriquement[2], l'inconvénient, quand on utilise l'histogramme de couleur, est que si un objet similaire est dans le champ de vision, celui-ci risque d'avoir des états similaires.</p><br/>
+
+<p align='justify'>Dans cette vidéo, l'objet cible étant un visage et étant la seul personne, il y a peu de chance d'avoir le même état que l'objet cible.</p><br/>
+<br/>
+<br/>
+
+
+## Suivi avec différents nombres de particules
+
+<p align='center'>
+  Capture d'écran du programme avec les différents nombres de particules pour la détection.
+</p>
+<br/>
+<br/>
+
+
+### Commentaires:
+
+<p align='justify'>On peut constater que plus le nombre de particules augmente, plus le suivi devient précis.</p><br/>
+
+<p align='justify'>Au départ avec 50 particules, il y a quelques erreurs quand l'objet est en mouvement et qu'il s'occulte. À 100 particules, le suivi devient un peu plus stable. À 300, les particules sont toutes sur les régions de peau.</p><br/>
+
+<p align='justify'>On remarque également que lorsqu'il rencontre de grandes régions différentes mais uniformes, comme l'ordinateur dans cette vidéo, il reste quelques points qui ne sont pas sur leur cible avec très peu de particules.</p>
+<br/>
+<br/>
+
+
+## Histogramme RGB vs histogramme de niveaux de gris
+
+<p align='center'>
+  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.
+</p>
+<br/>
+<br/>
+
+
+### Commentaire:
+
+<p align='justify'>Je peux constater qu'il y a une erreur au niveau de mon code mais théoriquement[1], l'histogramme de couleur améliore le suivi par état[1] car il donne plus d'informations contrairement au niveau de gris.</p>
+<br/>
+<br/>
+
+
+## References
+
+<p align='justify'>[1] Site web Researchgate, titre ''Direction Based Modfied Particle Filter for Vehicle Tracking" Novembre 2015</p><br/>
+
+<p align='justify'>[2] Site web Researchgate, titre ''Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications" , auteur : Dale Joshua R. Del Carmen et Rhandley Cajote, Novembre 2018.</p><br/>
+<br/>
+<br/>
+
+
