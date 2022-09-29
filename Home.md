@@ -14,10 +14,10 @@
 
 <p align="justify">Ce travail implémente un algorithme de suivi d'objets en mouvement selon l'approche de filtre de particules, plus précisemment, un algorithme de suivi par noyau selon l'approche du filtre à particules.</p><br/>
 
-<p align="justify">Composantes:</p><br/>
+<p align="justify">Composantes:</p>
 <ul>
-  <li>Modèle d'apparence</li><br/>
-  <li>Modèle de mouvement</li><br/>
+  <li>Modèle d'apparence</li>
+  <li>Modèle de mouvement</li>
 </ul>
 <br/>
 <br/>
