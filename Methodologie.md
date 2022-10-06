@@ -14,12 +14,12 @@
 <p align='justify'>Dans un premier temps, on construit le modèle d'apparence en cherchant toute
 l'information nécessaire pour décrire l'objet cible:</p><br/>
 <ul>
-  <li>On récupère le vidéo et ses information techniques (nombre de trames, hauteur, largeur, etc</li>
-  <li>On récupère l'information de la première trame pour modéliser l'apparence de notre objet suivi:</li>
+  <li><b>Informations de la vidéo</b>: On récupère le vidéo et ses information techniques (nombre de trames, hauteur, largeur, etc</li>
+  <li><b>Informations de la première trame</b>: On récupère l'information de la première trame pour modéliser l'apparence de notre objet suivi:</li>
   <ul>
-    <li>Cadre très étroit pour contenir l'objet du suivi et éliminer le plus d'arrière-plan</li>
-    <li>Histogramme de couleur pour décrire l'information dans le cadre donc l'objet</li>
-    <li><p align='justify'>On génère un nombre aléatoire pour notre filtre en fonction de la hauteur et de la largeur de notre cadre et du nombre de particules que l'on souhaite utiliser.</p></li>
+    <li><b>Le cadre</b>: Cadre très étroit pour contenir l'objet du suivi et éliminer le plus d'arrière-plan</li>
+    <li><b>L'histogramme de couleur</b>: Histogramme de couleur pour décrire l'information dans le cadre donc l'objet</li>
+    <li><p align='justify'><b>Le filtre à particules</b>: On génère un nombre aléatoire pour notre filtre en fonction de la hauteur et de la largeur de notre cadre et du nombre de particules que l'on souhaite utiliser.</p></li>
   </ul>
 </ul>
 <br/>
@@ -29,8 +29,8 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
 
 <p align='justify'>Dans un deuxième temps, on construit le modèle de mouvement pour prédire son emplacement dans les prochaines trames:</p><br/>
 <ul>
-  <li>On initialise le suivi par histogramme.</li>
-  <li>Pour chaque trame, sans compter la première:</li>
+  <li><b>Initialisation</b>: On initialise le suivi par histogramme.</li>
+  <li><b>Pour chaque trame</b>, sans compter la première:</li>
   <ul>
     <li>Récupérer la trame et son information au niveau de la couleur</li>
     <li><p align='justify'>Activer le suivi de l'histogramme de couleur qui compare la trame avec la trame précédente (Dans mon code indépendament malheureusement)</p></li>
