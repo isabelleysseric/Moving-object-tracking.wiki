@@ -5,3 +5,8 @@
 <br/>
 <br/>
 
+## Composantes de l'algorithmes de suivi
+
+- Modele d'apparence
+- Modele de mouvements
+
