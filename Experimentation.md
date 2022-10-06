@@ -6,3 +6,17 @@
 <br/>
 
 ## Modification des histogrammes
+
+- Résultat avec histogramme de couleurs RGB
+<br/>
+
+- Résultat avec histogramme de niveaux de gris
+<br/>
+<br/>
+
+
+## Discussion
+
+<br/>
+<br/>
+
