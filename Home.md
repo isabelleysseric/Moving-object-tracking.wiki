@@ -32,12 +32,29 @@
 <br/>
 
 
+## Discussion: 
+
+### Forces et faiblesse de la méthode
+
+<p align='justify'><b>La méthode de filtre de particules</b> est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
+
+<p align='justify'><b>L'histogramme de couleur</b> permet de donner plus d'information sur l'objet mais aussi améliore le suivi par état quand il est utilisé avec les filtres à particules.</p><br/>
+
+<p align='justify'><b>La pondération</b> permet de réduire le nombre de particule nécessaire au suivi sans affecter la précision, bien au contraire.</p><br/>
+
+<p align='justify'>Par contre, il est nécessaire d'avoir un nombre suffisament grand de particules pour que la précision soit bonne, ce qui entraine un coût au niveau du temps de calcul.</p><br/>
+<br/>
+
+
+
 ## References
 
-<p align='justify'>[1] Site web Researchgate, titre ''Direction Based Modfied Particle Filter for Vehicle Tracking" Novembre 2015</p><br/>
+[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015
+<br/>
 
-<p align='justify'>[2] Site web Researchgate, titre ''Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications" , auteur : Dale Joshua R. Del Carmen et Rhandley Cajote, Novembre 2018.</p><br/>
+[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.<br/>
 <br/>
 <br/>
+
 
 
