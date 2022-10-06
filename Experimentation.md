@@ -7,16 +7,23 @@
 
 ## Modification des histogrammes
 
-- Résultat avec histogramme de couleurs RGB
+- Modification de la dimension de la région d'intérêt 
 <br/>
 
-- Résultat avec histogramme de niveaux de gris
+- Modification des différents nombres de particules (N=50, N=100, N=200, N=300)
+<br/>
+
+- Modification avec histogramme de couleurs RGB
+<br/>
+
+- Modification avec histogramme de niveaux de gris
 <br/>
 <br/>
 
 
 ## Discussion
 
+Forces et faiblesse de la méthode:
 <br/>
 <br/>
 
