@@ -20,7 +20,7 @@
 
 
 
-## Experimentatation1: Histogramme couleur (RGB) vs histogramme de niveaux de gris
+## Experimentatation1: Histogramme couleur vs histogramme de niveaux de gris
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_histogram_coulor_and_gray.png" /><br/>
