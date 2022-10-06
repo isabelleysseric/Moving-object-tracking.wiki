@@ -25,15 +25,6 @@
 
 ## Discussion
 
-<p align="justify"></p><br/>
-
-<p align="justify"></p><br/>
-<br/>
-<br/>
-
-
-## Discussion: 
-
 ### Forces et faiblesse de la méthode
 
 <p align='justify'><b>La méthode de filtre de particules</b> est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
