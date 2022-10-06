@@ -9,7 +9,7 @@
 ## Implémentation
 
 
-### Etape 1
+### Etape 1: Modèle d'apparence
 
 <p align='justify'>Dans un premier temps, on construit le modèle d'apparence en cherchant toute
 l'information nécessaire pour décrire l'objet cible:</p><br/>
@@ -25,7 +25,7 @@ l'information nécessaire pour décrire l'objet cible:</p><br/>
 <br/>
 
 
-### Etape 2
+### Etape 2: Modèle de mouvements
 
 <p align='justify'>Dans un deuxième temps, on construit le modèle de mouvement pour prédire son emplacement dans les prochaines trames:</p><br/>
 <ul>
