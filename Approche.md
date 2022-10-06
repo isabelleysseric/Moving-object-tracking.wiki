@@ -21,3 +21,9 @@
 <br/>
 
 
+## Versions
+
+- Suivi d'objet en mouvements
+- Suivi de visages en mouvements
+<br/>
+<br/>
