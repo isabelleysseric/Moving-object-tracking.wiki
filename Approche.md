@@ -5,8 +5,19 @@
 <br/>
 <br/>
 
+
 ## Composantes de l'algorithmes de suivi
 
 - Modele d'apparence
 - Modele de mouvements
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/algorithm_suivi_par_filtre_particules.png" />
+  <i>Figure: Algorithme de suivi par filtre de particules</i>
+</p>  
+<br/>
+<br/>
+
 
