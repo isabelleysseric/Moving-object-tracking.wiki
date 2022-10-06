@@ -52,7 +52,7 @@
 
 ### Commentaires:
 
-<p align='justify'>On peut constater que plus le nombre de particules augmente, plus le suivi devient précis.</p><br/>
+On peut constater que plus le nombre de particules augmente, plus le suivi devient précis.</p><br/>
 
 <p align='justify'>Au départ avec 50 particules, il y a quelques erreurs quand l'objet est en mouvement et qu'il s'occulte. À 100 particules, le suivi devient un peu plus stable. À 300, les particules sont toutes sur les régions de peau.</p><br/>
 
@@ -96,9 +96,10 @@
 
 ## References
 
-<p align='justify'>[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015</p><br/>
+[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015
+<br/>
 
-<p align='justify'>[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.</p><br/>
+[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.<br/>
 <br/>
 <br/>
 
