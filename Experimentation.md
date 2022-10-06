@@ -20,25 +20,27 @@
 
 
 
-## Experimentatation1: Histogramme couleur vs histogramme de niveaux de gris
+## Eperimentation 1 : Modification de la dimension de la région d'intérêt
 
 <p align='center'>
-  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_histogram_coulor_and_gray.png" /><br/>
-  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.<br/>
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_detection_cible.png" /><br/>
+  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.<br/>
 </p>
 <br/>
+
+
+**Commentaires**:
+
+<p align='justify'>Plus la région grandit, plus le temps de calcul devient important. Ici, le nombre d'erreur augmente.</p><br/>
+
+<p align='justify'>Mais théoriquement[2], l'inconvénient, quand on utilise l'histogramme de couleur, est que si un objet similaire est dans le champ de vision, celui-ci risque d'avoir des états similaires.</p><br/>
+
+<p align='justify'>Dans cette vidéo, l'objet cible étant un visage et étant la seul personne, il y a peu de chance d'avoir le même état que l'objet cible.</p><br/>
+<br/>
 <br/>
 
 
-### Commentaire:
-
-<p align='justify'>Je peux constater qu'il y a une erreur au niveau de mon code mais théoriquement[1], l'histogramme de couleur améliore le suivi par état[1] car il donne plus d'informations contrairement au niveau de gris.</p>
-<br/>
-<br/>
-
-
-
-## Experimentation2: Suivi avec différents nombres de particules
+## Experimentation 2  : Suivi avec différents nombres de particules
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_particules_number.png" /><br/>
@@ -60,6 +62,25 @@
 
 
 
+
+
+## Experimentatation 3: Histogramme couleur vs histogramme de niveaux de gris
+
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_histogram_coulor_and_gray.png" /><br/>
+  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.<br/>
+</p>
+<br/>
+
+
+**Commentaire**:
+
+<p align='justify'>Je peux constater qu'il y a une erreur au niveau de mon code mais théoriquement[1], l'histogramme de couleur améliore le suivi par état[1] car il donne plus d'informations contrairement au niveau de gris.</p>
+<br/>
+<br/>
+
+
+
 ## Discussion: Forces et faiblesse de la méthode
 
 <p align='justify'>La méthode de filtre de particules est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
@@ -71,25 +92,13 @@
 <p align='justify'>Par contre, il est nécessaire d'avoir un nombre suffisament grand de particules pour que la précision soit bonne, ce qui entraine un coût au niveau du temps de calcul.</p><br/>
 <br/>
 
-<p align='center'>
-  <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_detection_cible.png" /><br/>
-  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.<br/>
-</p>
-<br/>
-<br/>
 
 
-### Commentaires
+## References
 
-<p align='justify'>Plus la région grandit, plus le temps de calcul devient important. Ici, le nombre d'erreur augmente.</p><br/>
+<p align='justify'>[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015</p><br/>
 
-<p align='justify'>Mais théoriquement[2], l'inconvénient, quand on utilise l'histogramme de couleur, est que si un objet similaire est dans le champ de vision, celui-ci risque d'avoir des états similaires.</p><br/>
-
-<p align='justify'>Dans cette vidéo, l'objet cible étant un visage et étant la seul personne, il y a peu de chance d'avoir le même état que l'objet cible.</p><br/>
-<br/>
-<br/>
-
-
+<p align='justify'>[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.</p><br/>
 <br/>
 <br/>
 
