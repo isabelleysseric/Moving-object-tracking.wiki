@@ -1,4 +1,4 @@
-# Suivi d'objets en mouvement<br/>*Modele d'apparance et Modele de mouvement *
+# Suivi d'objets en mouvement<br/>*Modele d'apparance et Modele de mouvement*
 <br/>
 <br/>
 
