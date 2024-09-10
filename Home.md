@@ -1,4 +1,4 @@
-<h1 align="center">Suivi d'objets en mouvement<br/><i>Modele d'apparance et Modele de mouvement</i></h1>
+<h1 align="center">Tracking Moving Objects<br><i>Appearance Model and Motion Model</i></h1>
 <br/>
 <br/>
 
@@ -54,12 +54,12 @@
 
 ## Introduction
 
-<p align="justify">Ce travail implémente un algorithme de suivi d'objets en mouvement selon l'approche de filtre de particules, plus précisemment, un algorithme de suivi par noyau selon l'approche du filtre à particules.</p><br/>
+<p align="justify">This work implements a moving object tracking algorithm based on the particle filter approach, more precisely, a kernel tracking algorithm based on the particle filter approach.</p><br/>
 
-<p align="justify">Composantes:</p>
+<p align="justify">Components:</p>
 <ul>
-  <li>Modèle d'apparence</li>
-  <li>Modèle de mouvement</li>
+  <li>Appearance model</li>
+  <li>Motion model</li>
 </ul>
 <br/>
 <br/>
@@ -67,25 +67,25 @@
 
 ## Discussion
 
-### Forces et faiblesse de la méthode
+### Strengths and weaknesses of the method
 
-<p align='justify'><b>La méthode de filtre de particules</b> est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
+<p align='justify'><b>The particle filter method</b> is a good tracking method because it is robust to background noise and partial occlusion of the tracked objects.</p><br/>
 
-<p align='justify'><b>L'histogramme de couleur</b> permet de donner plus d'information sur l'objet mais aussi améliore le suivi par état quand il est utilisé avec les filtres à particules.</p><br/>
+<p align='justify'><b>The color histogram</b> allows to give more information about the object but also improves state tracking when used with particle filters.</p><br/>
 
-<p align='justify'><b>La pondération</b> permet de réduire le nombre de particule nécessaire au suivi sans affecter la précision, bien au contraire.</p><br/>
+<p align='justify'><b>Weighting</b> allows to reduce the number of particles needed for tracking without affecting the precision, quite the contrary.</p><br/>
 
-<p align='justify'>Par contre, il est nécessaire d'avoir un nombre suffisament grand de particules pour que la précision soit bonne, ce qui entraine un coût au niveau du temps de calcul.</p><br/>
+<p align='justify'>On the other hand, it is necessary to have a sufficiently large number of particles for the precision to be good, which entails a cost in terms of computation time.</p><br/>
 <br/>
 
 
 
 ## References
 
-[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015
+[1] ResearchGate website, Article "[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" published in 2015
 <br/>
 
-[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.<br/>
+[2] ResearchGate website, Article "[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , author: [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote) published in 2018.<br/>
 <br/>
 <br/>
 
