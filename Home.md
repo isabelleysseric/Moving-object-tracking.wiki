@@ -1,4 +1,4 @@
-<h1 align="center">Suivi d'objets en mouvement<br/>Modele d'apparance et Modele de mouvement</h1>
+<h1 align="center">Suivi d'objets en mouvement<br/><italic>Modele d'apparance et Modele de mouvement</italic></h1>
 <br/>
 <br/>
 
