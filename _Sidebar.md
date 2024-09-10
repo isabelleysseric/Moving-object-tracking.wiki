@@ -8,7 +8,7 @@
 
 **Dossiers**
 
-* [Approche](https://github.com/isabelleysseric/Moving-object-tracking/wiki/Approche)
-* [Methodologie](https://github.com/isabelleysseric/Moving-object-tracking/wiki/Methodologie)
+* [Approach](https://github.com/isabelleysseric/Moving-object-tracking/wiki/Approach)
+* [Methodology](https://github.com/isabelleysseric/Moving-object-tracking/wiki/Methodology)
 * [Experimentation](https://github.com/isabelleysseric/Moving-object-tracking/wiki/Experimentation)
 
