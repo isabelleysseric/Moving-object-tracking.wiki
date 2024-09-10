@@ -48,39 +48,38 @@
 <br/>
 
 
-## Implémentation
+## Implementation
 
 
-### Etape 1: Modèle d'apparence
+### First Step: Appearance model
 
-<p align='justify'>Dans un premier temps, on construit le modèle d'apparence en cherchant toute
-l'information nécessaire pour décrire l'objet cible:</p><br/>
+<p align='justify'>First, we build the appearance model by searching for all the information needed to describe the target object:</p><br/>
 <ul>
-  <li><b>Informations de la vidéo</b>: On récupère le vidéo et ses information techniques (nombre de trames, hauteur, largeur, etc</li>
-  <li><b>Informations de la première trame</b>: On récupère l'information de la première trame pour modéliser l'apparence de notre objet suivi:</li>
+  <li><b>Video information</b>: We retrieve the video and its technical information (number of frames, height, width, etc.)</li>
+  <li><b>First frame information</b>: We retrieve the information from the first frame to model the appearance of our tracked object:</li>
   <ul>
-    <li><b>Le cadre</b>: Cadre très étroit pour contenir l'objet du suivi et éliminer le plus d'arrière-plan</li>
-    <li><b>L'histogramme de couleur</b>: Histogramme de couleur pour décrire l'information dans le cadre donc l'objet</li>
-    <li><p align='justify'><b>Le filtre à particules</b>: On génère un nombre aléatoire pour notre filtre en fonction de la hauteur et de la largeur de notre cadre et du nombre de particules que l'on souhaite utiliser.</p></li>
+    <li><b>The frame</b>: Very narrow frame to contain the tracked object and eliminate as much background as possible</li>
+    <li><b>The color histogram</b>: Color histogram to describe the information in the frame, therefore the object</li>
+    <li><p align='justify'><b>The particle filter</b>: We generate a random number for our filter based on the height and width of our frame and the number of particles we want to use.</p></li>
   </ul>
 </ul>
 <br/>
 
 
-### Etape 2: Modèle de mouvements
+### Second Step: Motion model
 
-<p align='justify'>Dans un deuxième temps, on construit le modèle de mouvement pour prédire son emplacement dans les prochaines trames:</p><br/>
+<p align='justify'>Secondly, we build the motion model to predict its location in the next frames:</p><br/>
 <ul>
-  <li><b>Initialisation</b>: On initialise le suivi par histogramme.</li>
-  <li><b>Pour chaque trame</b>, sans compter la première:</li>
+  <li><b>Initialization</b>: We initialize the histogram tracking.</li>
+  <li><b>For each frame</b>, not counting the first:</li>
   <ul>
-    <li>Récupérer la trame et son information au niveau de la couleur</li>
-    <li><p align='justify'>Activer le suivi de l'histogramme de couleur qui compare la trame avec la trame précédente (Dans mon code indépendament malheureusement)</p></li>
-    <li>Chercher le même cadre qu'à l'état précédent</li>
-    <li>Générer des nouveaux cadre pour le futur cade</li>
-    <li><p align='justify'>Puis pour chacun, vérifier sa similarité avec le cadre qui se trouve à la trame précédente en fonction de son état.</p></li>
-    <li><p align='justify'>calculer les probabilités cumulatives pour chaque cadre pour déterminer l'état courant parmi ceux-ci. Ce sera celui avec le poids le plus élevé.</p></li>
-    <li>Afficher l'état courant de chaque cadre avec un point.</li>
+    <li>Retrieve the frame and its color information</li>
+    <li><p align='justify'>Activate the color histogram tracking that compares the frame with the previous frame (In my code independently unfortunately)</p></li>
+    <li>Search for the same frame as in the previous state</li>
+    <li>Generate new frames for the future frame</li>
+    <li><p align='justify'>Then for each, check its similarity with the frame that is in the previous frame according to its state.</p></li>
+    <li><p align='justify'>calculate the cumulative probabilities for each frame to determine the current state among them. It will be the one with the highest weight.</p></li>
+    <li>Display the current state of each frame with a point.</li>
   </ul>
 </ul>
 <br/>
