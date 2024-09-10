@@ -9,16 +9,16 @@
 <br/>
 
 
-## Composantes de l'algorithmes de suivi
+## Components of the tracking algorithm
 
-- Modele d'apparence
-- Modele de mouvements
+- Appearance model
+- Movement model
 <br/>
 <br/>
 
 <p align="center">
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/algorithm_suivi_par_filtre_particules.png" />
-  <i>Figure: Algorithme de suivi par filtre de particules</i>
+  <i>Figure: Particle Filter Tracking Algorithm</i>
 </p>  
 <br/>
 <br/>
@@ -26,7 +26,7 @@
 
 ## Versions
 
-- Suivi d'objet en mouvements
-- Suivi de visages en mouvements
+- Object tracking in motion
+- Face tracking in motion
 <br/>
 <br/>
