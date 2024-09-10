@@ -48,101 +48,99 @@
 <br/>
 
 
-## Différentes experimentations
+## Different experiments
 
-- Modification de la dimension de la région d'intérêt 
+- Changing the size of the region of interest
 
-- Modification des différents nombres de particules (N=50, N=100, N=200, N=300)
+- Changing the different numbers of particles (N=50, N=100, N=200, N=300)
 
-- Modification avec histogramme de couleurs RGB
+- Changing with RGB color histogram
 
-- Modification avec histogramme de niveaux de gris
+- Changing with grayscale histogram
 <br/>
 <br/>
 
 
 
 
-## Eperimentation 1 : Modification de la dimension de la région d'intérêt
+## First Experiment : Changing the size of the region of interest
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_detection_cible.png" /><br/>
-  Capture d'écran du programme avec une petite et une grande fenêtre pour le suivi d'objet.<br/>
+  Screenshot of the program with a small and a large window for object tracking.<br/>
 </p>
 <br/>
 
 
-**Commentaires**:
+**Comments**:
 
-<p align='justify'>Plus la région grandit, plus le temps de calcul devient important. Ici, le nombre d'erreur augmente.</p><br/>
+<p align='justify'>The larger the region, the longer the computation time becomes. Here, the number of errors increases.</p><br/>
 
-<p align='justify'>Mais théoriquement[2], l'inconvénient, quand on utilise l'histogramme de couleur, est que si un objet similaire est dans le champ de vision, celui-ci risque d'avoir des états similaires.</p><br/>
+<p align='justify'>But theoretically[2], the disadvantage, when using the color histogram, is that if a similar object is in the field of view, it risks having similar states.</p><br/>
 
-<p align='justify'>Dans cette vidéo, l'objet cible étant un visage et étant la seul personne, il y a peu de chance d'avoir le même état que l'objet cible.</p><br/>
+<p align='justify'>In this video, the target object being a face and being the only person, there is little chance of having the same state as the target object.</p><br/>
 <br/>
 <br/>
 
 
-## Experimentation 2  : Suivi avec différents nombres de particules
+## Second Experimentation : Tracking with different numbers of particles
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_particules_number.png" /><br/>
-  Capture d'écran du programme avec les différents nombres de particules pour la détection.<br/>
+  Screenshot of the program with the different numbers of particles for the detection.<br/>
 </p>
 <br/>
 <br/>
 
 
-### Commentaires:
+### Comments:
 
-On peut constater que plus le nombre de particules augmente, plus le suivi devient précis.</p><br/>
+We can see that the more the number of particles increases, the more precise the tracking becomes.</p><br/>
 
-<p align='justify'>Au départ avec 50 particules, il y a quelques erreurs quand l'objet est en mouvement et qu'il s'occulte. À 100 particules, le suivi devient un peu plus stable. À 300, les particules sont toutes sur les régions de peau.</p><br/>
+<p align='justify'>At the beginning with 50 particles, there are some errors when the object is moving and it occludes itself. At 100 particles, the tracking becomes a little more stable. At 300, the particles are all on the skin regions.</p><br/>
 
-<p align='justify'>On remarque également que lorsqu'il rencontre de grandes régions différentes mais uniformes, comme l'ordinateur dans cette vidéo, il reste quelques points qui ne sont pas sur leur cible avec très peu de particules.</p>
+<p align='justify'>We also notice that when it encounters large different but uniform regions, like the computer in this video, there are still some points that are not on their target with very few particles.</p>
 <br/>
 <br/>
 
 
-
-
-
-## Experimentatation 3: Histogramme couleur vs histogramme de niveaux de gris
+## Third Experimentatation : Color histogram vs. grayscale histogram
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Moving-object-tracking/blob/main/images/tracking_histogram_coulor_and_gray.png" /><br/>
-  Capture d'écran du programme avec un histogramme couleurs puis un avec niveau de gris.<br/>
+  Screenshot of the program with a color histogram then one with grayscale.<br/>
 </p>
 <br/>
 
 
-**Commentaire**:
+**Comment**:
 
-<p align='justify'>Je peux constater qu'il y a une erreur au niveau de mon code mais théoriquement[1], l'histogramme de couleur améliore le suivi par état[1] car il donne plus d'informations contrairement au niveau de gris.</p>
+<p align='justify'>I can see that there is an error in my code but theoretically[1], the color histogram improves state-based tracking[1] because it gives more information unlike the gray level.</p>
 <br/>
 <br/>
 
 
 
-## Discussion: Forces et faiblesse de la méthode
+## Discussion : Strengths and weaknesses of the method
 
-<p align='justify'>La méthode de filtre de particules est une bonne méthode de suivi car elle est résistante au bruit de l'arrière-plan et à l'occultation partielle des objets suivis.</p><br/>
+<p align='justify'>The particle filter method is a good tracking method because it is resistant to background noise and partial occultation of the tracked objects.</p><br/>
 
-<p align='justify'>L'histogramme de couleur permet de donner plus d'information sur l'objet mais aussi améliore le suivi par état quand il est utilisé avec les filtres à particules.</p><br/>
+<p align='justify'>The color histogram allows to give more information on the object but also improves state-based tracking when used with particle filters.</p><br/>
 
-<p align='justify'>La pondération permet de réduire le nombre de particule nécessaire au suivi sans affecter la précision, bien au contraire.</p><br/>
+<p align='justify'>Weighting allows to reduce the number of particles needed for tracking without affecting the precision, quite the contrary.</p><br/>
 
-<p align='justify'>Par contre, il est nécessaire d'avoir un nombre suffisament grand de particules pour que la précision soit bonne, ce qui entraine un coût au niveau du temps de calcul.</p><br/>
+<p align='justify'>On the other hand, it is necessary to have a sufficiently large number of particles for the precision to be good, which entails a cost in terms of time calculation.</p>
+<br/>
 <br/>
 
 
 
 ## References
 
-[1] Site web Researchgate, titre ''[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" Novembre 2015
+[1] ResearchGate website, article "[Direction Based Modified Particle Filter for Vehicle Tracking](https://www.researchgate.net/publication/284431672_Direction_Based_Modfied_Particle_Filter_for_Vehicle_Tracking)" published in 2015
 <br/>
 
-[2] Site web Researchgate, titre ''[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , auteur : [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) et [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), Novembre 2018.<br/>
+[2] ResearchGate website, article "[Assessment of Vision-Based Vehicle Tracking for Traffic Monitoring Applications](https://www.researchgate.net/publication/331858802_Assessment_of_Vision-Based_Vehicle_Tracking_for_Traffic_Monitoring_Applications)" , authors: [Dale Joshua R. Del Carmen](https://www.researchgate.net/profile/Dale_Carmen) and [Rhandley Cajote](https://www.researchgate.net/profile/Rhandley_Cajote), published in 2018.<br/>
 <br/>
 <br/>
 
